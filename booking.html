@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking | SKYROUTE TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header: shared on all pages -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="SKYROUTE TRAVEL home"><svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path class="path" d="M3 38 C 14 42, 30 36, 40 20"/><path class="plane" d="M41 4 L6 19 L18 24 L22 37 Z M41 4 L18 24 L21 15 Z" fill-rule="evenodd"/></svg><span class="logo-text">SKYROUTE <small>TRAVEL</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
+    <nav class="nav-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a><a href="booking.html" class="active">Booking</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero hero--sm" style="--hero-img:url('https://images.unsplash.com/photo-1526495124232-a04e1849168c?auto=format&fit=crop&w=1600&q=70')">
+    <div class="container"><p class="crumbs"><a href="index.html">Home</a> / <a href="packages.html">Packages</a> / Booking</p><h1>Complete your booking</h1><p>Tell us who is traveling and when.</p></div>
+  </section>
+  <section class="section "><div class="container"><div class="layout-side"><div><h2>Your trip</h2><br><div class="grid grid--2"><div class="feature"><h3>Destination</h3><p>Dubai, United Arab Emirates</p></div><div class="feature"><h3>Package</h3><p>Dubai City Escape, 5 days</p></div></div><br><h2>Traveler information</h2><br><div class="form form--2"><div class="field"><label for="name">Full name</label><input id="name" type="text" placeholder="Your full name"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com"></div><div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="+252 ..."></div><div class="field"><label for="date">Travel date</label><input id="date" type="date" placeholder=""></div><div class="field"><label for="n">Number of travelers</label><select id="n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div><div class="field field--full"><label for="sr">Special requests</label><textarea id="sr" rows="4" placeholder="Dietary needs, celebrations, accessibility..."></textarea></div></div><br><div class="grid grid--2"><div class="feature"><i class="fa-solid fa-rotate-left"></i><h3>Free cancellation</h3><p>Up to 14 days before departure.</p></div><div class="feature"><i class="fa-solid fa-headset"></i><h3>Booking support</h3><p>Call +252 61 000 0000 any day, 8am to 8pm.</p></div></div></div><aside class="summary"><h3>Booking summary</h3><div class="mini"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=300&q=70" alt="Dubai"><div><strong>Dubai City Escape</strong><br>5 days, 4 nights</div></div><div class="row"><span>$899 x 2 travelers</span><span>$1,798</span></div><div class="row"><span>Taxes and fees</span><span>Included</span></div><div class="row total"><span>Total</span><span>$1,798</span></div><button class="btn btn--block" type="button">Confirm Booking <i class="fa-solid fa-arrow-right"></i></button><p class="note">Demo interface only. No payment is taken and no booking is sent.</p></aside></div></div></section>
+
+</main>
+
+<!-- Footer: shared on all pages -->
+<footer class="site-footer">
+  <div class="container grid footer-grid">
+    <div><a href="index.html" class="logo logo--light" aria-label="SKYROUTE TRAVEL home"><svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path class="path" d="M3 38 C 14 42, 30 36, 40 20"/><path class="plane" d="M41 4 L6 19 L18 24 L22 37 Z M41 4 L18 24 L21 15 Z" fill-rule="evenodd"/></svg><span class="logo-text">SKYROUTE <small>TRAVEL</small></span></a><p class="slogan">Your Journey, Our Passion.</p><p>Premium travel planning for every kind of traveler.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="booking.html">Booking</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Follow us</h4><div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div></div>
+  </div>
+  <p class="copyright">&copy; 2026 SKYROUTE TRAVEL. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

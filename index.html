@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SKYROUTE TRAVEL | Your Journey, Our Passion.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header: shared on all pages -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="SKYROUTE TRAVEL home"><svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path class="path" d="M3 38 C 14 42, 30 36, 40 20"/><path class="plane" d="M41 4 L6 19 L18 24 L22 37 Z M41 4 L18 24 L21 15 Z" fill-rule="evenodd"/></svg><span class="logo-text">SKYROUTE <small>TRAVEL</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
+    <nav class="nav-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" style="--hero-img:url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&q=70')">
+    <div class="container">
+      <span class="tagline">Your Journey, Our Passion.</span>
+      <h1>Explore The World, Create Memories</h1>
+      <p>Handpicked destinations and tour packages, planned by travel specialists who know every route.</p>
+      <form class="search" action="destinations.html">
+        <div class="field"><label for="where">Where to?</label><input id="where" type="text" placeholder="Dubai, Maldives, Turkey..."></div>
+        <div class="field"><label for="when">Travel date</label><input id="when" type="date"></div>
+        <div class="field"><label for="who">Travelers</label>
+          <select id="who"><option>1 traveler</option><option>2 travelers</option><option>3-5 travelers</option><option>6+ travelers</option></select></div>
+        <button class="btn" type="submit">Search <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Featured destinations -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Featured destinations</h2><p>Places our travelers book most this season.</p></div>
+      <div class="grid grid--3">
+        <article class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=70" alt="Dubai skyline at dusk" loading="lazy"></div>
+          <div class="card-body"><h3>Dubai</h3><p>United Arab Emirates</p><a class="link-arrow" href="destination-details.html">Explore Details <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        <article class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=70" alt="Overwater villas in the Maldives" loading="lazy"></div>
+          <div class="card-body"><h3>Maldives</h3><p>Indian Ocean</p><a class="link-arrow" href="destinations.html">Explore Details <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        <article class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=70" alt="Hot air balloons over Cappadocia" loading="lazy"></div>
+          <div class="card-body"><h3>Turkey</h3><p>Istanbul and Cappadocia</p><a class="link-arrow" href="destinations.html">Explore Details <i class="fa-solid fa-arrow-right"></i></a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular packages -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head"><h2>Popular tour packages</h2><p>Flights, stays and guides bundled in one clear price.</p></div>
+      <div class="grid grid--3">
+        <article class="card"><div class="card-img"><span class="badge">Best seller</span><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=70" alt="Dubai Marina" loading="lazy"></div>
+          <div class="card-body"><div class="card-meta"><span>Dubai, 5 days</span><span class="stars"><i class="fa-solid fa-star"></i> 4.9</span></div><h3>Dubai City Escape</h3><div class="card-meta"><span class="price">$899 <small>per person</small></span><a class="link-arrow" href="package-details.html">View Details <i class="fa-solid fa-arrow-right"></i></a></div></div></article>
+        <article class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=800&q=70" alt="Swiss Alps village" loading="lazy"></div>
+          <div class="card-body"><div class="card-meta"><span>Switzerland, 7 days</span><span class="stars"><i class="fa-solid fa-star"></i> 4.8</span></div><h3>Alpine Rail Journey</h3><div class="card-meta"><span class="price">$1,450 <small>per person</small></span><a class="link-arrow" href="packages.html">View Details <i class="fa-solid fa-arrow-right"></i></a></div></div></article>
+        <article class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1503152394-c571994fd383?auto=format&fit=crop&w=800&q=70" alt="Santorini white buildings" loading="lazy"></div>
+          <div class="card-body"><div class="card-meta"><span>Greece, 6 days</span><span class="stars"><i class="fa-solid fa-star"></i> 4.7</span></div><h3>Greek Island Hopping</h3><div class="card-meta"><span class="price">$1,120 <small>per person</small></span><a class="link-arrow" href="packages.html">View Details <i class="fa-solid fa-arrow-right"></i></a></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why choose us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Why choose us</h2></div>
+      <div class="grid grid--3">
+        <div class="feature"><i class="fa-solid fa-shield-heart"></i><h3>Trusted planning</h3><p>Every itinerary is checked by a specialist who has traveled the route.</p></div>
+        <div class="feature"><i class="fa-solid fa-tags"></i><h3>Clear pricing</h3><p>One price per person, with inclusions and exclusions listed up front.</p></div>
+        <div class="feature"><i class="fa-solid fa-headset"></i><h3>Support on the trip</h3><p>Reach a real person at any hour while you are away.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special offers -->
+  <section class="section section--tint">
+    <div class="container grid grid--2">
+      <div class="offer"><h3>Early booking: save 20%</h3><p>Reserve any Europe package 60 days ahead.</p><a class="btn btn--light" href="packages.html">See packages <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="offer"><h3>Family trips: kids travel half price</h3><p>Available on Dubai and Turkey packages.</p><a class="btn btn--light" href="packages.html">See packages <i class="fa-solid fa-arrow-right"></i></a></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>What travelers say</h2></div>
+      <div class="grid grid--3">
+        <blockquote class="quote"><p class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p><p>Our Dubai trip ran perfectly. Every transfer was on time and the hotel was exactly as described.</p><footer><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=60" alt="Amina H."> Amina H.</footer></blockquote>
+        <blockquote class="quote"><p class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p><p>They rebuilt our Turkey itinerary around my parents' pace. Everyone had a great time.</p><footer><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=60" alt="Omar S."> Omar S.</footer></blockquote>
+        <blockquote class="quote"><p class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></p><p>Clear prices, quick answers, and a Maldives honeymoon we still talk about.</p><footer><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=60" alt="Hodan M."> Hodan M.</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics -->
+  <!-- <section class="section stats">
+    <div class="container grid">
+      <div><strong>12,000+</strong>Happy travelers</div>
+      <div><strong>60+</strong>Destinations</div>
+      <div><strong>150</strong>Tour packages</div>
+      <div><strong>10 yrs</strong>Of experience</div>
+    </div>
+  </section> -->
+</main>
+
+<!-- Footer: shared on all pages -->
+<footer class="site-footer">
+  <div class="container grid footer-grid">
+    <div><a href="index.html" class="logo logo--light" aria-label="SKYROUTE TRAVEL home"><svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path class="path" d="M3 38 C 14 42, 30 36, 40 20"/><path class="plane" d="M41 4 L6 19 L18 24 L22 37 Z M41 4 L18 24 L21 15 Z" fill-rule="evenodd"/></svg><span class="logo-text">SKYROUTE <small>TRAVEL</small></span></a><p class="slogan">Your Journey, Our Passion.</p><p>Premium travel planning for every kind of traveler.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="booking.html">Booking</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Follow us</h4><div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div></div>
+  </div>
+  <p class="copyright">&copy; 2026 SKYROUTE TRAVEL. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
